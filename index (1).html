@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vennela's Food Delivery</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header>
+        <h1>🍽️ Vennela's Food Delivery</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Menu</a>
+            <a href="#">Order</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Hot & Spicy Meals Delivered Fast!</h2>
+        <p>Order your favorite dishes anytime, anywhere.</p>
+        <button onclick="orderNow()">Order Now</button>
+    </section>
+
+    <section class="menu">
+        <h2>Our Popular Dishes</h2>
+        <div class="card">
+            <h3>Double Masala Chicken Biryani</h3>
+            <p>🔥 Extra spicy, full of flavor.</p>
+            <button onclick="addToCart('Double Masala Chicken Biryani')">Add to Cart</button>
+        </div>
+        <div class="card">
+            <h3>Paneer Butter Masala</h3>
+            <p>Creamy & perfect with naan.</p>
+            <button onclick="addToCart('Paneer Butter Masala')">Add to Cart</button>
+        </div>
+        <div class="card">
+            <h3>Veggie Pizza</h3>
+            <p>Cheesy, loaded with fresh veggies.</p>
+            <button onclick="addToCart('Veggie Pizza')">Add to Cart</button>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Vennela's Food Delivery | Built with ❤️</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
